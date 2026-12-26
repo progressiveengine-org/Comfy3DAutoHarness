@@ -3,7 +3,7 @@
 
 [git]
 # Remote repository URL (SSH or HTTPS with token/credential helper).
-repo_url = "git@github.com:ProgressiveEngine-org/shooter.git"
+repo_url = "https://github.com/progressiveengine-org/Comfy3DAutoHarness.git"
 # Local working clone directory managed by the harness.
 local_clone_dir = "./.harness_work/repo"
 branch = "main"

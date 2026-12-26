@@ -1,0 +1,9 @@
+{
+  "asset_id": "s2_prop_08_antistatic_ground_mat",
+  "workflow_mode": "multi_view",
+  "target_height_m": 0.04,
+  "target_width_m": 1.4,
+  "max_triangles": 3000,
+  "max_texture_px": 1024,
+  "seed": 42
+}

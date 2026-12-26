@@ -1,0 +1,9 @@
+{
+  "asset_id": "s2_prop_01_respawn_gurney",
+  "workflow_mode": "multi_view",
+  "target_height_m": 1.75,
+  "target_width_m": 0.85,
+  "max_triangles": 10000,
+  "max_texture_px": 1024,
+  "seed": 42
+}

@@ -1,0 +1,9 @@
+{
+  "asset_id": "s2_prop_06_quick_loadout_locker",
+  "workflow_mode": "multi_view",
+  "target_height_m": 1.95,
+  "target_width_m": 0.9,
+  "max_triangles": 8000,
+  "max_texture_px": 1024,
+  "seed": 42
+}

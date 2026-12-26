@@ -1,0 +1,9 @@
+{
+  "asset_id": "s2_prop_07_portable_cryo_box",
+  "workflow_mode": "multi_view",
+  "target_height_m": 0.45,
+  "target_width_m": 0.6,
+  "max_triangles": 6000,
+  "max_texture_px": 1024,
+  "seed": 42
+}

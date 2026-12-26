@@ -29,6 +29,8 @@ jobs:
           for p in sorted(root.rglob("*")):
               if not p.is_file() or ".git" in p.parts or p.name == "LICENSE":
                   continue
+              if p.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp", ".glb", ".gltf"):
+                  continue
               data = p.read_bytes()
               for i, b in enumerate(data):
                   if b not in (9, 10, 13) and not (32 <= b <= 126):

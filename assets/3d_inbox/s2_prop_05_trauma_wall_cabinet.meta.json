@@ -1,0 +1,9 @@
+{
+  "asset_id": "s2_prop_05_trauma_wall_cabinet",
+  "workflow_mode": "multi_view",
+  "target_height_m": 0.95,
+  "target_width_m": 0.8,
+  "max_triangles": 7000,
+  "max_texture_px": 1024,
+  "seed": 42
+}
