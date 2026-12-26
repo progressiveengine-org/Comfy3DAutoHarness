@@ -1,0 +1,55 @@
+{
+  "1": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "{{IMAGE_FRONT}}"
+    }
+  },
+  "2": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "{{IMAGE_SIDE}}"
+    }
+  },
+  "3": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "{{IMAGE_BACK}}"
+    }
+  },
+  "4": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "{{IMAGE_ISO}}"
+    }
+  },
+  "5": {
+    "class_type": "Hy3DModelLoader",
+    "inputs": {
+      "model": "tencent/Hunyuan3D-2.1",
+      "precision": "fp16",
+      "low_vram_mode": true
+    }
+  },
+  "6": {
+    "class_type": "Hy3DGenerateMultiViewMesh",
+    "inputs": {
+      "pipeline": ["5", 0],
+      "front": ["1", 0],
+      "side": ["2", 0],
+      "back": ["3", 0],
+      "extra": ["4", 0],
+      "seed": "{{SEED}}",
+      "steps": 30,
+      "generate_pbr": true
+    }
+  },
+  "7": {
+    "class_type": "Hy3DExportMesh",
+    "inputs": {
+      "trimesh": ["6", 0],
+      "filename_prefix": "{{OUTPUT_PREFIX}}",
+      "file_format": "glb"
+    }
+  }
+}

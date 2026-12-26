@@ -1,0 +1,7 @@
+build/
+config.toml
+.harness_work/
+*.log
+*.o
+*.a
+CMakeUserPresets.json

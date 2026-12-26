@@ -1,0 +1,67 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+# Copy to config.toml and edit for your Arch Linux + RTX 3090 Ti workstation.
+
+[git]
+# Remote repository URL (SSH or HTTPS with token/credential helper).
+repo_url = "git@github.com:ProgressiveEngine-org/shooter.git"
+# Local working clone directory managed by the harness.
+local_clone_dir = "./.harness_work/repo"
+branch = "main"
+# Automatically commit and push generated GLB + manifest back to the remote.
+auto_push = true
+commit_author_name = "Comfy3DAutoHarness"
+commit_author_email = "comfy3d-harness@users.noreply.github.com"
+
+[paths]
+# Relative path inside the repository where reference images or per-asset folders appear.
+# Supported layouts inside inbox_dir:
+#   1) Single image:             inbox_dir/my_prop.png
+#   2) 4-view turnaround sheet:  inbox_dir/my_prop_turnaround.jpg  (auto-sliced into 4 views)
+#   3) Per-asset folder:         inbox_dir/my_prop/{front,side,back,iso}.png (+ optional meta.json)
+inbox_dir = "assets/3d_inbox"
+# Relative path inside the repository where generated GLB files are written.
+output_dir = "assets/models/generated"
+# Relative path inside the repository for persistent SHA-256 job manifest.
+manifest_path = "assets/models/generated/comfy3d_manifest.json"
+# Scratch workspace for sliced reference tiles and temporary downloads.
+temp_dir = "./.harness_work/tmp"
+
+[comfyui]
+# Local ComfyUI HTTP endpoint (default 127.0.0.1:8188).
+base_url = "http://127.0.0.1:8188"
+# Export your ComfyUI graph via "Save (API Format)" and replace image filenames
+# with placeholders: {{IMAGE_PRIMARY}}, {{IMAGE_FRONT}}, {{IMAGE_SIDE}},
+# {{IMAGE_BACK}}, {{IMAGE_ISO}}, {{OUTPUT_PREFIX}}, {{SEED}}.
+workflow_single_view = "./workflows/trellis2_single_view.json"
+workflow_multi_view = "./workflows/hunyuan3d_multiview.json"
+# Request timeout for HTTP calls (seconds) and maximum job wait time (seconds).
+http_timeout_sec = 30
+job_timeout_sec = 900
+poll_history_sec = 3.0
+# Allowed output mesh extensions collected from ComfyUI history outputs.
+mesh_extensions = [".glb", ".gltf", ".obj"]
+default_seed = 42
+
+[slicer]
+# Automatically split *_turnaround.{jpg,png,webp} 16:9 4-view sheets into 4 square tiles.
+enable_auto_slice = true
+turnaround_suffix = "_turnaround"
+tile_size_px = 768
+# Neutral studio backdrop RGB for auto-segmentation (matches #A2A2A2 studio sheets).
+backdrop_rgb = [162, 162, 162]
+foreground_threshold = 28
+
+[blender]
+# Optional headless Blender post-processing (pivot Z=0, real-world meters, decimation, preview).
+enabled = false
+blender_bin = "blender"
+finalize_script = "./scripts/blender_finalize_glb.py"
+default_max_triangles = 12000
+default_max_texture_px = 1024
+render_preview_png = true
+
+[daemon]
+# Seconds between GitHub polling cycles in `watch` mode.
+poll_interval_sec = 60
+# Maximum consecutive failures for a single asset before marking it failed in manifest.
+max_retries = 2

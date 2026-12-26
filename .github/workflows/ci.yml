@@ -1,0 +1,53 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        compiler: [g++, clang++]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install build dependencies
+        run: sudo apt-get update && sudo apt-get install -y cmake ninja-build libpng-dev libjpeg-dev clang
+
+      - name: Policy check (ASCII-only and SPDX AGPL-3.0-only)
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import sys
+
+          root = Path(".")
+          bad = []
+          for p in sorted(root.rglob("*")):
+              if not p.is_file() or ".git" in p.parts or p.name == "LICENSE":
+                  continue
+              data = p.read_bytes()
+              for i, b in enumerate(data):
+                  if b not in (9, 10, 13) and not (32 <= b <= 126):
+                      bad.append(f"NON-ASCII: {p} byte 0x{b:02x} at offset {i}")
+                      break
+              if p.suffix in (".hpp", ".cpp", ".py", ".toml", ".yml", ".service") or p.name == "CMakeLists.txt":
+                  head = data[:200].decode("ascii", errors="ignore")
+                  if "SPDX-License-Identifier: AGPL-3.0-only" not in head:
+                      bad.append(f"MISSING-SPDX: {p}")
+          if bad:
+              print("\n".join(bad))
+              sys.exit(1)
+          print("Policy check passed.")
+          PY
+
+      - name: Configure and build
+        env:
+          CXX: ${{ matrix.compiler }}
+        run: cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release && cmake --build build
+
+      - name: Run CTest suite
+        run: ctest --test-dir build --output-on-failure

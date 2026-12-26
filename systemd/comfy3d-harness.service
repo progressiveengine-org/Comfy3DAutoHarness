@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+[Unit]
+Description=Comfy3DAutoHarness - GitHub to local ComfyUI 3D asset automation daemon (C++20)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/Comfy3DAutoHarness
+ExecStart=%h/Comfy3DAutoHarness/build/comfy3d-harness watch --config %h/Comfy3DAutoHarness/config.toml
+Restart=on-failure
+RestartSec=15
+
+[Install]
+WantedBy=default.target
