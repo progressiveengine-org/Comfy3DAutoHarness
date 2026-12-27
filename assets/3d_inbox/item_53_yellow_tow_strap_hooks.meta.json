@@ -1,0 +1,9 @@
+{
+  "asset_id": "item_53_yellow_tow_strap_hooks",
+  "workflow_mode": "single_view",
+  "target_height_m": 0.12,
+  "target_width_m": 0.34,
+  "max_triangles": 5000,
+  "max_texture_px": 1024,
+  "seed": 42
+}

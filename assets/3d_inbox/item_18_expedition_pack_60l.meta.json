@@ -1,0 +1,9 @@
+{
+  "asset_id": "item_18_expedition_pack_60l",
+  "workflow_mode": "single_view",
+  "target_height_m": 0.72,
+  "target_width_m": 0.46,
+  "max_triangles": 7000,
+  "max_texture_px": 1024,
+  "seed": 42
+}

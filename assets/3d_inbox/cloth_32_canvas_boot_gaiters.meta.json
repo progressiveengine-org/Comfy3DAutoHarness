@@ -1,0 +1,9 @@
+{
+  "asset_id": "cloth_32_canvas_boot_gaiters",
+  "workflow_mode": "single_view",
+  "target_height_m": 0.42,
+  "target_width_m": 0.36,
+  "max_triangles": 5000,
+  "max_texture_px": 1024,
+  "seed": 42
+}

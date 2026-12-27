@@ -1,0 +1,9 @@
+{
+  "asset_id": "item_37_chrono_device_1810_case",
+  "workflow_mode": "single_view",
+  "target_height_m": 0.18,
+  "target_width_m": 0.22,
+  "max_triangles": 8000,
+  "max_texture_px": 1024,
+  "seed": 42
+}

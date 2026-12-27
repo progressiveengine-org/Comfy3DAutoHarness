@@ -1,0 +1,9 @@
+{
+  "asset_id": "loot_01_deer_suede",
+  "workflow_mode": "single_view",
+  "target_height_m": 0.14,
+  "target_width_m": 0.36,
+  "max_triangles": 4000,
+  "max_texture_px": 1024,
+  "seed": 42
+}

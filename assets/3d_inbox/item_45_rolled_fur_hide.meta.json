@@ -1,0 +1,9 @@
+{
+  "asset_id": "item_45_rolled_fur_hide",
+  "workflow_mode": "single_view",
+  "target_height_m": 0.18,
+  "target_width_m": 0.45,
+  "max_triangles": 4500,
+  "max_texture_px": 1024,
+  "seed": 42
+}

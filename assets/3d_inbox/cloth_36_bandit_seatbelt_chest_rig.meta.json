@@ -1,0 +1,9 @@
+{
+  "asset_id": "cloth_36_bandit_seatbelt_chest_rig",
+  "workflow_mode": "single_view",
+  "target_height_m": 0.54,
+  "target_width_m": 0.5,
+  "max_triangles": 6500,
+  "max_texture_px": 1024,
+  "seed": 42
+}

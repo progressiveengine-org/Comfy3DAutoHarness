@@ -1,0 +1,9 @@
+{
+  "asset_id": "bandit_03_kassel_rooftop_sniper",
+  "workflow_mode": "single_view",
+  "target_height_m": 1.74,
+  "target_width_m": 0.66,
+  "max_triangles": 18000,
+  "max_texture_px": 1024,
+  "seed": 42
+}

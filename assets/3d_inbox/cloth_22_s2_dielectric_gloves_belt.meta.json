@@ -1,0 +1,9 @@
+{
+  "asset_id": "cloth_22_s2_dielectric_gloves_belt",
+  "workflow_mode": "single_view",
+  "target_height_m": 0.36,
+  "target_width_m": 0.44,
+  "max_triangles": 5500,
+  "max_texture_px": 1024,
+  "seed": 42
+}

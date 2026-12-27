@@ -1,0 +1,9 @@
+{
+  "asset_id": "cloth_38_bandit_hardhat_goggles",
+  "workflow_mode": "single_view",
+  "target_height_m": 0.24,
+  "target_width_m": 0.42,
+  "max_triangles": 5500,
+  "max_texture_px": 1024,
+  "seed": 42
+}

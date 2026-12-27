@@ -1,0 +1,9 @@
+{
+  "asset_id": "loot_18_catalytic_enzyme_flask",
+  "workflow_mode": "single_view",
+  "target_height_m": 0.2,
+  "target_width_m": 0.12,
+  "max_triangles": 4000,
+  "max_texture_px": 1024,
+  "seed": 42
+}

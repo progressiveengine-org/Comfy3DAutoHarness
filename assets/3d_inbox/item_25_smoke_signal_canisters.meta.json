@@ -1,0 +1,9 @@
+{
+  "asset_id": "item_25_smoke_signal_canisters",
+  "workflow_mode": "single_view",
+  "target_height_m": 0.18,
+  "target_width_m": 0.2,
+  "max_triangles": 4000,
+  "max_texture_px": 1024,
+  "seed": 42
+}

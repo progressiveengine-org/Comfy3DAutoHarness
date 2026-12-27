@@ -1,0 +1,9 @@
+{
+  "asset_id": "item_54_ice_axe_steel_crampons",
+  "workflow_mode": "single_view",
+  "target_height_m": 0.58,
+  "target_width_m": 0.32,
+  "max_triangles": 6000,
+  "max_texture_px": 1024,
+  "seed": 42
+}

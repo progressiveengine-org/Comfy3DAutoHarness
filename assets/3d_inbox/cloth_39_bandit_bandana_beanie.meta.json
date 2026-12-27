@@ -1,0 +1,9 @@
+{
+  "asset_id": "cloth_39_bandit_bandana_beanie",
+  "workflow_mode": "single_view",
+  "target_height_m": 0.26,
+  "target_width_m": 0.38,
+  "max_triangles": 4500,
+  "max_texture_px": 1024,
+  "seed": 42
+}

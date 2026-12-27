@@ -1,0 +1,9 @@
+{
+  "asset_id": "cloth_03_wool_cable_sweater",
+  "workflow_mode": "single_view",
+  "target_height_m": 0.7,
+  "target_width_m": 0.68,
+  "max_triangles": 5500,
+  "max_texture_px": 1024,
+  "seed": 42
+}

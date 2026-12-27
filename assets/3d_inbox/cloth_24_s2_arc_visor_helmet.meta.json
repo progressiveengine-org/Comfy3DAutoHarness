@@ -1,0 +1,9 @@
+{
+  "asset_id": "cloth_24_s2_arc_visor_helmet",
+  "workflow_mode": "single_view",
+  "target_height_m": 0.36,
+  "target_width_m": 0.28,
+  "max_triangles": 6500,
+  "max_texture_px": 1024,
+  "seed": 42
+}

@@ -1,0 +1,9 @@
+{
+  "asset_id": "item_35_steel_shutter_bolt_sensor",
+  "workflow_mode": "single_view",
+  "target_height_m": 0.12,
+  "target_width_m": 0.36,
+  "max_triangles": 5000,
+  "max_texture_px": 1024,
+  "seed": 42
+}

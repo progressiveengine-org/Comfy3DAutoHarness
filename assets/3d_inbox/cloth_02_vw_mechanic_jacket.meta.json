@@ -1,0 +1,9 @@
+{
+  "asset_id": "cloth_02_vw_mechanic_jacket",
+  "workflow_mode": "single_view",
+  "target_height_m": 0.76,
+  "target_width_m": 0.7,
+  "max_triangles": 6000,
+  "max_texture_px": 1024,
+  "seed": 42
+}

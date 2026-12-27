@@ -1,0 +1,9 @@
+{
+  "asset_id": "cloth_27_alpine_leather_boots",
+  "workflow_mode": "single_view",
+  "target_height_m": 0.26,
+  "target_width_m": 0.32,
+  "max_triangles": 5500,
+  "max_texture_px": 1024,
+  "seed": 42
+}

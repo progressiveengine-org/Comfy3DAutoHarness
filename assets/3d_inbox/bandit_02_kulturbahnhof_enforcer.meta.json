@@ -1,0 +1,9 @@
+{
+  "asset_id": "bandit_02_kulturbahnhof_enforcer",
+  "workflow_mode": "single_view",
+  "target_height_m": 1.82,
+  "target_width_m": 0.68,
+  "max_triangles": 18000,
+  "max_texture_px": 1024,
+  "seed": 42
+}

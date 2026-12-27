@@ -1,0 +1,9 @@
+{
+  "asset_id": "loot_02_boar_leather",
+  "workflow_mode": "single_view",
+  "target_height_m": 0.08,
+  "target_width_m": 0.55,
+  "max_triangles": 4000,
+  "max_texture_px": 1024,
+  "seed": 42
+}

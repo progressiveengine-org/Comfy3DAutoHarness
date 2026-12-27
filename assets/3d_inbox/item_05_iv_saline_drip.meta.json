@@ -1,0 +1,9 @@
+{
+  "asset_id": "item_05_iv_saline_drip",
+  "workflow_mode": "single_view",
+  "target_height_m": 0.08,
+  "target_width_m": 0.26,
+  "max_triangles": 4500,
+  "max_texture_px": 1024,
+  "seed": 42
+}

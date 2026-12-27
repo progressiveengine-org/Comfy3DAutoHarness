@@ -1,0 +1,9 @@
+{
+  "asset_id": "loot_12_bio_spark_capacitor",
+  "workflow_mode": "single_view",
+  "target_height_m": 0.16,
+  "target_width_m": 0.28,
+  "max_triangles": 4500,
+  "max_texture_px": 1024,
+  "seed": 42
+}

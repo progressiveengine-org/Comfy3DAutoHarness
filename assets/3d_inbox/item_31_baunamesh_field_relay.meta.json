@@ -1,0 +1,9 @@
+{
+  "asset_id": "item_31_baunamesh_field_relay",
+  "workflow_mode": "single_view",
+  "target_height_m": 1.25,
+  "target_width_m": 0.42,
+  "max_triangles": 6500,
+  "max_texture_px": 1024,
+  "seed": 42
+}

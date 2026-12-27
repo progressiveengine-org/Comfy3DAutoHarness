@@ -1,0 +1,9 @@
+{
+  "asset_id": "cloth_26_forest_ribbed_sweater",
+  "workflow_mode": "single_view",
+  "target_height_m": 0.7,
+  "target_width_m": 0.66,
+  "max_triangles": 5500,
+  "max_texture_px": 1024,
+  "seed": 42
+}

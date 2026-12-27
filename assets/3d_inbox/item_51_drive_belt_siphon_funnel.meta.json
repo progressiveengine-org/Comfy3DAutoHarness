@@ -1,0 +1,9 @@
+{
+  "asset_id": "item_51_drive_belt_siphon_funnel",
+  "workflow_mode": "single_view",
+  "target_height_m": 0.14,
+  "target_width_m": 0.34,
+  "max_triangles": 4500,
+  "max_texture_px": 1024,
+  "seed": 42
+}
