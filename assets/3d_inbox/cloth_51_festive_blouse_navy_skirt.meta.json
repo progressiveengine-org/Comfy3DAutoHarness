@@ -1,0 +1,9 @@
+{
+  "asset_id": "cloth_51_festive_blouse_navy_skirt",
+  "workflow_mode": "single_view",
+  "target_height_m": 1.1,
+  "target_width_m": 0.58,
+  "max_triangles": 6500,
+  "max_texture_px": 1024,
+  "seed": 42
+}

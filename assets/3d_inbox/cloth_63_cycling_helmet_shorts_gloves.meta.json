@@ -1,0 +1,9 @@
+{
+  "asset_id": "cloth_63_cycling_helmet_shorts_gloves",
+  "workflow_mode": "single_view",
+  "target_height_m": 0.48,
+  "target_width_m": 0.56,
+  "max_triangles": 6500,
+  "max_texture_px": 1024,
+  "seed": 42
+}

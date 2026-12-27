@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-only -->
-# Comfy3DAutoHarness 3D Production Queue (138 Assets)
+# Comfy3DAutoHarness 3D Production Queue (154 Assets)
 
 All images are EXIF-free, neutral-studio-grey references paired 1:1 with ASCII `*.meta.json` sidecars.
 
@@ -8,9 +8,9 @@ All images are EXIF-free, neutral-studio-grey references paired 1:1 with ASCII `
 | S2 Medbay Hero Props (`s2_prop_01..08`) | 8 | `multi_view` (4-panel turnaround) | 6,000-12,000 |
 | Mob Loot, Pelts & Boss Trophies (`loot_01..24`) | 24 | `single_view` (768x768) | 4,000-7,500 |
 | Hero Survival, Medical, Build & Chrono Items (`item_01..54`) | 54 | `single_view` (768x768) | 3,000-8,000 |
-| All-Faction & Temporal 1910/1810 Wardrobe (`cloth_01..48`) | 48 | `single_view` (768x768) | 4,500-6,500 |
+| All-Faction, Festive, Sports, Climbing & 1910/1810 Wardrobe (`cloth_01..64`) | 64 | `single_view` (768x768) | 4,500-7,500 |
 | Full-Body Bandit Archetypes (`bandit_01..04`) | 4 | `single_view` (1024x1024) | 18,000 |
-| **TOTAL QUEUED** | **138** | | |
+| **TOTAL QUEUED** | **154** | | |
 
 ## Complete Asset Table
 
@@ -68,6 +68,22 @@ All images are EXIF-free, neutral-studio-grey references paired 1:1 with ASCII `
 | `cloth_46_1910_wool_shawl_bonnet` | `single_view` | 0.46 | 0.54 | 5000 | `cloth_46_1910_wool_shawl_bonnet.jpg` |
 | `cloth_47_1910_antique_leather_boots` | `single_view` | 0.26 | 0.32 | 5500 | `cloth_47_1910_antique_leather_boots.jpg` |
 | `cloth_48_1810_hooded_travel_cloak` | `single_view` | 1.10 | 0.64 | 6500 | `cloth_48_1810_hooded_travel_cloak.jpg` |
+| `cloth_49_festive_linen_sundress` | `single_view` | 1.05 | 0.56 | 6000 | `cloth_49_festive_linen_sundress.jpg` |
+| `cloth_50_festive_burgundy_dress` | `single_view` | 1.02 | 0.54 | 6000 | `cloth_50_festive_burgundy_dress.jpg` |
+| `cloth_51_festive_blouse_navy_skirt` | `single_view` | 1.10 | 0.58 | 6500 | `cloth_51_festive_blouse_navy_skirt.jpg` |
+| `cloth_52_festive_linen_blazer_shirt` | `single_view` | 0.78 | 0.62 | 6500 | `cloth_52_festive_linen_blazer_shirt.jpg` |
+| `cloth_53_festive_navy_chinos_belt` | `single_view` | 0.98 | 0.44 | 5500 | `cloth_53_festive_navy_chinos_belt.jpg` |
+| `cloth_54_festive_derby_loafer_shoes` | `single_view` | 0.14 | 0.46 | 5500 | `cloth_54_festive_derby_loafer_shoes.jpg` |
+| `cloth_55_festive_cardigan_pashmina` | `single_view` | 0.58 | 0.54 | 5500 | `cloth_55_festive_cardigan_pashmina.jpg` |
+| `cloth_56_festive_watch_jewelry_box` | `single_view` | 0.14 | 0.24 | 5500 | `cloth_56_festive_watch_jewelry_box.jpg` |
+| `cloth_57_climber_stone_leggings` | `single_view` | 0.96 | 0.38 | 5500 | `cloth_57_climber_stone_leggings.jpg` |
+| `cloth_58_climber_sage_tank_top` | `single_view` | 0.60 | 0.44 | 4500 | `cloth_58_climber_sage_tank_top.jpg` |
+| `cloth_59_athletic_tee_trail_shorts` | `single_view` | 0.85 | 0.62 | 5500 | `cloth_59_athletic_tee_trail_shorts.jpg` |
+| `cloth_60_climbing_harness_chalk_kit` | `single_view` | 0.62 | 0.48 | 7500 | `cloth_60_climbing_harness_chalk_kit.jpg` |
+| `cloth_61_climbing_approach_shoes` | `single_view` | 0.14 | 0.46 | 6000 | `cloth_61_climbing_approach_shoes.jpg` |
+| `cloth_62_running_windbreaker_anorak` | `single_view` | 0.74 | 0.64 | 6000 | `cloth_62_running_windbreaker_anorak.jpg` |
+| `cloth_63_cycling_helmet_shorts_gloves` | `single_view` | 0.48 | 0.56 | 6500 | `cloth_63_cycling_helmet_shorts_gloves.jpg` |
+| `cloth_64_meshtastic_solar_repeater_kit` | `single_view` | 0.34 | 0.28 | 7000 | `cloth_64_meshtastic_solar_repeater_kit.jpg` |
 | `item_01_cat_tourniquet` | `single_view` | 0.05 | 0.18 | 3500 | `item_01_cat_tourniquet.jpg` |
 | `item_02_trauma_bandage_gauze` | `single_view` | 0.08 | 0.22 | 3500 | `item_02_trauma_bandage_gauze.jpg` |
 | `item_03_chest_seal_needle` | `single_view` | 0.03 | 0.20 | 3000 | `item_03_chest_seal_needle.jpg` |

@@ -1,0 +1,9 @@
+{
+  "asset_id": "cloth_55_festive_cardigan_pashmina",
+  "workflow_mode": "single_view",
+  "target_height_m": 0.58,
+  "target_width_m": 0.54,
+  "max_triangles": 5500,
+  "max_texture_px": 1024,
+  "seed": 42
+}

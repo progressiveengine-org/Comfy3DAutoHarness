@@ -1,0 +1,9 @@
+{
+  "asset_id": "cloth_61_climbing_approach_shoes",
+  "workflow_mode": "single_view",
+  "target_height_m": 0.14,
+  "target_width_m": 0.46,
+  "max_triangles": 6000,
+  "max_texture_px": 1024,
+  "seed": 42
+}

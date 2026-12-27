@@ -1,0 +1,9 @@
+{
+  "asset_id": "cloth_64_meshtastic_solar_repeater_kit",
+  "workflow_mode": "single_view",
+  "target_height_m": 0.34,
+  "target_width_m": 0.28,
+  "max_triangles": 7000,
+  "max_texture_px": 1024,
+  "seed": 42
+}

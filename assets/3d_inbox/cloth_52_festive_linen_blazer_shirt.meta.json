@@ -1,0 +1,9 @@
+{
+  "asset_id": "cloth_52_festive_linen_blazer_shirt",
+  "workflow_mode": "single_view",
+  "target_height_m": 0.78,
+  "target_width_m": 0.62,
+  "max_triangles": 6500,
+  "max_texture_px": 1024,
+  "seed": 42
+}

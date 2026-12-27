@@ -1,0 +1,9 @@
+{
+  "asset_id": "cloth_60_climbing_harness_chalk_kit",
+  "workflow_mode": "single_view",
+  "target_height_m": 0.62,
+  "target_width_m": 0.48,
+  "max_triangles": 7500,
+  "max_texture_px": 1024,
+  "seed": 42
+}
